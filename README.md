@@ -5,6 +5,9 @@
 [![license](https://img.shields.io/github/license/jadezane6634-ops/dsh-purge-flash?color=green)](LICENSE)
 [![stars](https://img.shields.io/github/stars/jadezane6634-ops/dsh-purge-flash?color=yellow)](https://github.com/jadezane6634-ops/dsh-purge-flash/stargazers)
 
+
+原作者adezane6634‑ops，此插件为1.5.4备份
+
 **常驻 1,597 token，零宿主补丁，被拒之后还有下一步。**
 
 装在 DSH 里，改的是**发出去的那一份请求体**：不碰宿主安装目录、不改权重、不要 API key。
